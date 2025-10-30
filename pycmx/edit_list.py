@@ -91,9 +91,9 @@ class EditList:
                         event_statements.append(stmt)
 
             elif type(stmt) is StmtSourceUMID:
-                break
-            else:
                 event_statements.append(stmt)
+            else:
+                break
 
         yield Event(statements=event_statements)
 
