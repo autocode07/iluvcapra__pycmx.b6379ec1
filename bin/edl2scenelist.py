@@ -14,10 +14,10 @@ log = logging.getLogger(__name__)
 
 
 def all_video_edits(edl):
-    for event in edl.events:
-        for edit in event.edits:
-            if edit.channels.video:
-                yield edit
+    """TODO: Implement this function"""
+    for edit in edl:
+        if edit.data['VIDEO'] == 'V':
+            yield edit
 
 
 def get_scene_name(edit, pattern):
